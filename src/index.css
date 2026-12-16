@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-heading: "Space Grotesk", "Inter", sans-serif;
+  --font-display: "Jua", "Space Grotesk", sans-serif;
+  --font-jua: "Jua", sans-serif;
+  --font-chewy: "Chewy", cursive;
+  --font-dela-gothic-one: "Dela Gothic One", cursive;
+  --font-space-grotesk: "Space Grotesk", sans-serif;
+  --font-inter: "Inter", sans-serif;
+
+  --color-cream: #FFFDF7;
+  --color-warm-cream: #FFF8E7;
+  --color-ink: #1E293B;
+  --color-mint: #9CE5C9;
+  --color-pink: #FF8FAB;
+  --color-butter: #FFE66D;
+  --color-lilac: #C8B6FF;
+  --color-cobalt: #3A86FF;
+  --color-coral: #FF6B6B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FFFDF7;
+    color: #1E293B;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-heading);
+  }
+}
+
+.font-jua {
+  font-family: "Jua", sans-serif;
+}
+
+.font-chewy {
+  font-family: "Chewy", cursive;
+}
+
+.font-dela,
+.font-dela-gothic-one {
+  font-family: "Dela Gothic One", cursive;
+}
+
+.font-space,
+.font-space-grotesk {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.font-inter {
+  font-family: "Inter", sans-serif;
+}
+
+.tactile-card {
+  border: 2px solid #1E293B;
+  box-shadow: 0 4px 0 #1E293B;
+  border-radius: 1.25rem;
+  background-color: #FFFFFF;
+}
+
+.tactile-btn {
+  border: 2px solid #1E293B;
+  box-shadow: 0 3px 0 #1E293B;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+.tactile-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 0 #1E293B;
+}
+
+.tactile-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #1E293B;
+}
+
+.tactile-pill {
+  border: 2px solid #1E293B;
+  box-shadow: 0 2px 0 #1E293B;
+  border-radius: 9999px;
+}
+
+.studio-grid-bg {
+  background-color: #FFF8E7;
+  background-image: radial-gradient(rgba(30, 41, 59, 0.14) 1.25px, transparent 1.25px);
+  background-size: 20px 20px;
+}
